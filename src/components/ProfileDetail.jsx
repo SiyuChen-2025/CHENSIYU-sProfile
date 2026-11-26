@@ -41,7 +41,7 @@ const PROFILE_CONTENT = {
           },
           {
             title: '同济大学 · 智能交互与机器人设计',
-            period: '',
+            period: '2027.9 --',
             details: [],
           },
         ],
@@ -101,35 +101,12 @@ const PROFILE_CONTENT = {
       {
         key: 'self',
         label: '自我评价',
-        intro: '我希望在研究生阶段继续主修交互设计与 AI 辅助设计，将设计研究与技术实践结合起来，进一步深入大健康、心理健康、时尚与纺织服装等议题。',
-        items: [
-          {
-            title: '核心优势',
-            details: [
-              '学习能力较强，具备良好的自我驱动力，能够主动探索并持续学习新事物。',
-              '心态乐观稳定，具备较强的团队协作与领导能力，能够在项目中承担推进与协调职责。',
-              '擅长从多维视角观察生活中的设计与交互问题，能够在用户需求、设计表达与技术实现之间建立联系。',
-              '乐于尝试新的研究方法与创作工具，对跨学科议题保持长期兴趣与投入。',
-            ],
-          },
-          {
-            title: '语言与学术能力',
-            details: [
-              '具有较强的英语阅读能力（雅思阅读 8.0）。',
-              '具有良好的英语口语能力（雅思口语 6.5）。',
-              '具有较为丰富的学术英语写作经验，能够支持英文论文阅读、整理与撰写。',
-            ],
-          },
-          {
-            title: '工具与软件能力',
-            details: [
-              '开发与实验：VS Code、Arduino 简易硬件、Unity、JupyterLab。',
-              '设计与创作：Figma、PS/AI/PR、AIGC 生成应用、Blender。',
-              '分析与可视化：GraphPad 绘图及相关数据整理表达。',
-              '服装 CAD 软件：Vstitcher、至尊宝纺、CLO 3D 等相关软件。',
-            ],
-          },
-       
+        intro: '',
+        paragraphs: [
+          '如果用一句话介绍自己，我大概是一个容易被稀奇的新问题吸引、又执着于设计落地可能性的人。一路选择读设计相关学科，是因为我很享受设计发生的过程：一个模糊的念头，经过讨论、尝试和反复调整，慢慢变成能被看见、被使用、被感受的东西；我也很珍惜和有着同样感受的人交流的时刻。',
+          '我习惯自主学习，遇到感兴趣的问题习惯主动寻找资料、摸索工具。很感谢 AI 让我从未如此敢于踏进陌生领域，也让我意识到独立思考有时会变成一种固执。所以我正在练习给不同的声音多留一点空间。',
+          '我热爱头脑风暴，常常为一个新点子而兴奋。但比起开头的热情，进入反复修改、抠细节的阶段更考验我的耐心，我也常在这个时候感到疲惫。我希望未来的自己既能提出有趣的问题，也能陪一个想法走完不那么有趣的后半程。',
+          '设计之外，我对空间艺术、文学、哲学和心理学保持关注，也喜欢旅行、电影、弹琴、写字、摄影，对陌生的环境与感受始终保有好奇心。',
         ],
       },
     ],
@@ -172,7 +149,7 @@ const PROFILE_CONTENT = {
           },
           {
             title: 'Tongji University · Intelligent Interaction and Robot Design',
-            period: '',
+            period: '2027.09 --',
             details: [],
           },
         ],
@@ -232,42 +209,12 @@ const PROFILE_CONTENT = {
       {
         key: 'self',
         label: 'Self-Evaluation',
-        intro: 'For graduate study, I hope to continue focusing on interaction design and AI-aided design, connecting design research with technical practice while exploring healthcare, mental wellness, fashion, and textile-related topics.',
-        items: [
-          {
-            title: 'Core Strengths',
-            details: [
-              'Strong learning ability and solid self-motivation, with a willingness to actively explore and learn new things.',
-              'Optimistic and emotionally stable mindset, with strong teamwork and leadership capability.',
-              'Able to observe design and interaction problems in everyday life from multiple perspectives and connect user insight, design expression, and technical implementation.',
-              'Open to new research methods and creative tools, with sustained interest in interdisciplinary work.',
-            ],
-          },
-          {
-            title: 'Language & Academic Skills',
-            details: [
-              'Strong English reading ability (IELTS Reading 8.0).',
-              'Good spoken English ability (IELTS Speaking 6.5).',
-              'Relatively rich experience in academic English writing, supporting literature reading, synthesis, and paper development.',
-            ],
-          },
-          {
-            title: 'Tools & Software',
-            details: [
-              'Development & Experimentation: VS Code, Arduino-based hardware prototyping, Unity, and JupyterLab.',
-              'Design & Creation: Figma, PS/AI/PR, AIGC generation tools, and Blender.',
-              'Analysis & Visualization: GraphPad and related data organization and visual expression workflows.',
-              'Fashion CAD: Vstitcher, Zhizunbaofang, CLO 3D, and related software.',
-            ],
-          },
-          {
-            title: 'Interests & Research Plan',
-            details: [
-              'Broad interests including piano (Amateur Level 10 with distinction), calligraphy (Gold Award, comprehensive category, Hangzhou Art Festival 2022), and film.',
-              'At graduate level, I plan to continue studying interaction design and AI-aided design, with strong interest in healthcare, mental wellness, fashion, and textile-apparel fields.',
-              'I hope to combine emerging technologies with user-centered perspectives to produce thoughtful and meaningful design work.',
-            ],
-          },
+        intro: '',
+        paragraphs: [
+          "If I had to describe myself in one sentence, I'm someone easily drawn to curious new problems yet committed to making a design actually land. I've kept choosing design-related fields because I enjoy the process of design happening: a vague idea, through discussion, attempts and repeated adjustment, gradually becomes something you can see, use and feel — and I treasure the moments of exchanging ideas with people who feel the same way.",
+          "I learn on my own by habit: whenever something interests me, I go find materials, explore the tools, and try to build the idea. I'm grateful that AI has made me more willing than ever to step into unfamiliar territory, and it's also shown me that independent thinking can sometimes harden into stubbornness — so I'm practicing leaving more room for other voices.",
+          "I love brainstorming and often get excited about a new idea. But compared with that opening spark, the repetitive-revision, detail-polishing stage is far more of a test of patience, and I often feel tired there. I hope my future self can both raise interesting questions and stay with an idea through its less interesting second half.",
+          "Beyond design, I keep an eye on spatial art, literature, philosophy and psychology, and I love travel, film, piano, calligraphy and photography — always curious about unfamiliar places and feelings. Some people say my MBTI is a mix of INFP and INTJ, which probably means a romantic dreamer and a stubborn engineer share one brain, so I can't help tinkering with things that are 'a bit odd but maybe useful' — and I enjoy it far too much.",
         ],
       },
     ],
@@ -334,34 +281,40 @@ function ProfileDetail() {
           </div>
 
           <div key={`${modeKey}-${activeTab}`} className="profile-tab-panel profile-switch-fade">
-            <p className="profile-section-intro">{activeSection.intro}</p>
-            <div className="profile-entry-list">
-              {activeSection.items.map((item) => (
-                <article key={item.title} className="profile-entry">
-                  <div className="profile-entry-head">
-                    <h4>{item.title}</h4>
-                    {item.period ? <span>{item.period}</span> : null}
-                  </div>
-                  <ul>
-                    {item.details.map((detail) => (
-                      <li key={typeof detail === 'string' ? detail : detail.text}>
-                        <span>{typeof detail === 'string' ? detail : detail.text}</span>
-                        {typeof detail === 'string' || !detail.proof ? null : (
-                          <a
-                            href={`${baseHref}${detail.proof.href}`}
-                            target="_blank"
-                            rel="noreferrer"
-                            className="profile-proof-link"
-                          >
-                            {getProofLabel(detail.proof.label)}
-                          </a>
-                        )}
-                      </li>
-                    ))}
-                  </ul>
-                </article>
-              ))}
-            </div>
+            {activeSection.intro && <p className="profile-section-intro">{activeSection.intro}</p>}
+            {activeSection.paragraphs ? (
+              <div className="profile-paragraphs">
+                {activeSection.paragraphs.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
+              </div>
+            ) : (
+              <div className="profile-entry-list">
+                {activeSection.items.map((item) => (
+                  <article key={item.title} className="profile-entry">
+                    <div className="profile-entry-head">
+                      <h4>{item.title}</h4>
+                      {item.period ? <span>{item.period}</span> : null}
+                    </div>
+                    <ul>
+                      {item.details.map((detail) => (
+                        <li key={typeof detail === 'string' ? detail : detail.text}>
+                          <span>{typeof detail === 'string' ? detail : detail.text}</span>
+                          {typeof detail === 'string' || !detail.proof ? null : (
+                            <a
+                              href={`${baseHref}${detail.proof.href}`}
+                              target="_blank"
+                              rel="noreferrer"
+                              className="profile-proof-link"
+                            >
+                              {getProofLabel(detail.proof.label)}
+                            </a>
+                          )}
+                        </li>
+                      ))}
+                    </ul>
+                  </article>
+                ))}
+              </div>
+            )}
           </div>
         </section>
       </main>

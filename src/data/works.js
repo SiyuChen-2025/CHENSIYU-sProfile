@@ -34,6 +34,7 @@ export const WORKS = [
     responsibility: '科研项目，担任唯一学生负责人，负责项目推进与核心工作执行。',
     advisor: '麻菁 苏云',
     outcome: '',
+    codeRepo: 'https://gitee.com/Chen-siyuuuuuuuu/fashion-flow.git',
     galleryImages: [
       `${import.meta.env.BASE_URL}projects/FashionFLOW/1.jpg`,
       `${import.meta.env.BASE_URL}projects/FashionFLOW/2.jpg`,

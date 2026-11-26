@@ -63,7 +63,6 @@ function WorkDetail() {
             <h1>{work.title}</h1>
             {!isVisualCollection && <p>{work.subtitle}</p>}
           </div>
-          {work.summary && <p className="detail-summary">{work.summary}</p>}
         </header>
 
         {isVisualCollection ? (
@@ -77,7 +76,13 @@ function WorkDetail() {
               <div><small>02 · KEYWORDS</small><h2>{labels.keywords}</h2><div className="tag-list">{work.tags.map((tag) => <span key={tag}>{tag}</span>)}</div></div>
             </section>
 
-            {work.summary && <section className="detail-section detail-overview"><small>03 · OVERVIEW</small><h2>{labels.overview}</h2><p>{work.summary}</p></section>}
+            {(work.summary || work.codeRepo) && (
+              <section className="detail-section detail-overview">
+                <small>03 · OVERVIEW</small><h2>{labels.overview}</h2>
+                {work.summary && <p>{work.summary}</p>}
+                {work.codeRepo && <a className="code-repo-link" href={work.codeRepo} target="_blank" rel="noreferrer">{work.codeRepo}</a>}
+              </section>
+            )}
 
             {(work.responsibility || work.advisor) && (
               <section className="detail-meta">
